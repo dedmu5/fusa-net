@@ -1,0 +1,34 @@
+# Core ML
+torch>=2.0
+torchaudio>=2.0
+torchvision>=0.15
+transformers>=4.35
+accelerate>=0.25
+safetensors>=0.4
+
+# Music processing
+music21>=9.0
+librosa>=0.10
+soundfile>=0.12
+
+# Data & ML utilities
+scikit-learn>=1.3
+numpy>=1.24
+pandas>=2.0
+Pillow>=10.0
+tqdm>=4.65
+faiss-cpu>=1.7
+
+# Logging & visualization
+wandb>=0.16
+plotly>=5.0
+
+# MuQ audio encoder (install from source or HuggingFace)
+# See: https://github.com/muq-audio/muq
+muq
+
+# External binaries required (not pip-installable):
+#   Verovio  >= 4.0  — MusicXML → SVG rendering
+#   FluidSynth >= 2.3 — MIDI → WAV synthesis
+#   rsvg-convert     — SVG → PNG conversion (part of librsvg)
+#   GeneralUser GS SoundFont — required by FluidSynth

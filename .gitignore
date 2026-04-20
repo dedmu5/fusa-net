@@ -1,0 +1,129 @@
+# ###########################
+# Project Specific Ignores
+# ###########################
+
+# Directorio de salida principal definido en config.py
+# Contendrá las imágenes, audio y musicxml generados.
+/augmented_dataset_output/
+
+# Directorio de dependencias que contiene ejecutables y datos
+# como Verovio, FluidSynth y los SoundFonts.
+# Estos deben ser instalados por el usuario, no versionados en Git.
+/dependencies/
+
+
+# ###########################
+# Python Artifacts
+# ###########################
+
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Mypy cache
+.mypy_cache/
+
+
+# ###########################
+# Virtual Environments
+# ###########################
+
+# Ignorar entornos virtuales como venv, env, etc.
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak
+venv.bak
+
+
+# ###########################
+# IDE / Editor Configuration
+# ###########################
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / IntelliJ
+.idea/
+
+# Vim
+*.swp
+*.swo
+*.swn
+
+
+# ###########################
+# General Ignores
+# ###########################
+
+# Archivos de registro (logs)
+*.log
+logs/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Music and audio files
+*.mid
+*.xml
+*.wav
+*.musicxml
+*.mxl
+*.mp3
+*.flac
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pkl
+*.bin
+
+# Generated dataset files (but allow figures/ for README assets)
+*.png
+!figures/*.png
+*.csv
+*.bak
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# Output directories
+pdmx_fusa/
+augmented_dataset_output/
+augmented_dataset_output_v1/
+fusa_checkpoints/
+music_clip_model/
+wandb/
+embeddings/
+
