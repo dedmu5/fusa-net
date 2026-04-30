@@ -1,7 +1,6 @@
 # FUSA-Net: Fine-Grained Unified Score-Audio Alignment
 
 > **Master's thesis project — Pontificia Universidad Católica de Chile**  
-**Data Scientist | Machine Learning Engineer | Multimodal AI**
 > Cross-modal contrastive learning for Music Information Retrieval
 
 <br>
